@@ -5,6 +5,14 @@ version: 1.0.0
 date-released: 2026-12-05
 type: software
 license: [MIT, CC-BY-4.0]
+doi: 10.5281/zenodo.24919608
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24919608
+    description: "Concept DOI: all versions, resolves to the latest release"
+  - type: doi
+    value: 10.5281/zenodo.24919609
+    description: "Version 1.0.0"
 repository-code: "https://github.com/ESIcenter/ontology-derivation-method"
 abstract: >-
   A seven-step method for deriving an ontology from many partial, mostly informal frameworks: competency questions,

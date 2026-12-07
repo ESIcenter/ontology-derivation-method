@@ -1,5 +1,7 @@
 # Deriving an ontology from fragmented frameworks: method, templates and scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919608.svg)](https://doi.org/10.5281/zenodo.24919608)
+
 This repository contains the method used to develop [CODION](https://github.com/ESIcenter/codion-ontology), the Cognitive Operations, Disinformation and Influence Ontology, in a form that can be applied to other domains. It is meant for domains where knowledge is spread across many partial frameworks, standards and taxonomies, developed by different communities and mostly not machine-readable, and where a knowledge graph must connect what they describe separately.
 
 The method answers one question for each part of the domain: should an existing resource be **reused**, should a new concept be **aligned** with an existing ontology, should a reused vocabulary be **extended**, or must a new concept be **created**? It makes each answer traceable to a documented comparison and to the questions the ontology must answer.
