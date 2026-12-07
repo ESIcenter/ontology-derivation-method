@@ -1,0 +1,36 @@
+{
+  "title": "Deriving an ontology from fragmented frameworks: method, templates and scripts",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Tagarev, Todor",
+      "affiliation": "Institute of Information and Communication Technologies, Bulgarian Academy of Sciences",
+      "orcid": "0000-0003-4424-0201"
+    },
+    {
+      "name": "Sharkov, George",
+      "affiliation": "Institute of Information and Communication Technologies, Bulgarian Academy of Sciences; Research and Development and Innovation Consortium, Sofia, Bulgaria",
+      "orcid": "0000-0001-5086-311X"
+    }
+  ],
+  "description": "<p>A seven-step method for deriving an ontology from many partial, mostly informal frameworks, with templates, scripts and the CODION example. The steps are: competency questions; identification and characterisation of resources; coverage and overlap; relationships and concept alignment; an explicit reuse decision (reuse, align, extend, create) for each dimension; and modelling and evaluation. Scripts compute coverage heat maps, pairwise overlap and module connections, and run competency questions as tests. The scripts are licensed under MIT; the templates and examples under CC BY 4.0.</p>",
+  "keywords": [
+    "ontology engineering",
+    "ontology reuse",
+    "competency questions",
+    "framework comparison",
+    "knowledge graph"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24103508",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "publication_date": "2026-12-05"
+}
