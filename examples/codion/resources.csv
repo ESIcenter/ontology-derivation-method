@@ -1,0 +1,20 @@
+Resource,Section,Representation,Use in CODION
+DISARM [5],3.1,"Framework of phases, tactics, techniques and countermeasures with identifiers",Reused: DISARM elements as individuals in the disarm: namespace; extended by CODION classes
+EEAS FIMI reports [8–10],3.2,Analytical framework in reports,"Concepts: incident, behaviour-based analysis"
+ENISA Threat Landscape [17],3.3,Threat-landscape report,Concepts: infrastructure and operational assets
+AMAS [11],3.4,Standards-collaboration papers,Concepts: provenance as evidence; harm categories
+ABCDE [7],3.5,Analytical framework,"Concepts: actor, behaviour, content, degree, effect; audience lifecycle"
+"MITRE ATT&CK [6,20]",3.6,"Knowledge base, also available in STIX 2.1","Architectural precedent: tactic, technique, procedure"
+STIX 2.1 [21],"3.7, 3.13",Exchange standard with JSON schema,Aligned (Section 7.5)
+ALERT [22],3.8,Taxonomy,"Concepts: levers, effects, responses; actor categories (Chapter 6)"
+"RESIST 2 and 3 [23,24]",3.9,Response framework,Response-workflow stage vocabulary
+Zhou and Zhang [25]; FANDET [4],3.10,Ontologies of misinformation,Precedents for Module A
+Johnson et al. [NEW-5],3.10,Ontology in Turtle (cicmod) with datasets,Compared (Section 4)
+IOO [16]; DISINFOX [15],"3.1, 3.10",Ontology described in a paper; STIX 2.1 exchange model,Compared (Section 4); related through shared STIX concepts
+Chandrasekaran et al. [NEW-6]; Hamilton [NEW-7],3.10,OWL ontology; ontology proposal,Precedents for Module A and manipulation techniques
+Bebber [NEW-8]; Korobeynikov et al. [NEW-9],3.10,"Conceptual models, not formalised",Conceptual grounding for vulnerabilities and targets
+ETSI TR 104 159 [27],3.11,Technical report,Harm vocabulary and generative-AI attributes
+DE-CONSPIRATOR D2.4 [NEW-10],3.12,Codebook in prose,"DISARM extensions, to be added as techniques"
+DE-CONSPIRATOR D4.2 [NEW-11],3.12,"Dataset (single CSV table, CC BY 4.0) with codebook",Attribution claims mapped to Assertion and Evidence
+FIMI Taxonomy v4.1 [NEW-12],3.12,Taxonomy,Compared (Section 4)
+"PROV-O, ClaimReview, D3FEND, ORG, OWL-Time [NEW-13], [NEW-14], [NEW-15], [NEW-16], [NEW-17]",3.13,OWL or RDF vocabularies,Aligned (Section 7.5)

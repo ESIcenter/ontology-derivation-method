@@ -1,0 +1,17 @@
+Dimension,Decision,Source reused or aligned,Reason
+TTP / Behaviour,Reuse; extend,DISARM v1.6,"Maintained, machine-readable, adopted in EU practice"
+Countermeasure / Response,Reuse; extend; align,DISARM counters; D3FEND; STIX,"DISARM counters reused; classes added for legal, educational and narrative responses"
+Actor / Threat Actor,Create; align,PROV-O; W3C ORG; STIX,Sources mix rigid types and roles
+Campaign / Operation,Create; align,STIX,Granularity differs across sources
+ContentItem / Artifact,Create; align,PROV-O; schema.org,No formal source at the needed granularity
+Claim / Veracity,Create; align,"schema.org Claim, ClaimReview",Claim distinguished from narrative and fact check
+Narrative / Topic,Create,–,No source covers it primarily
+Target / Targeting,Create; align,STIX targets,Sources limited to audiences
+AudienceSegment,Create,–,Informed by ABCDE and RESIST; no formal source
+Sentiment / Affect / Emotion,Create,–,No source covers it primarily
+Network Position,Create,–,No source covers it primarily
+Objective / Motivation,Create,–,"Informed by ATT&CK, STIX and ALERT"
+Location / Geography,Create; align,schema.org Place; STIX,Simple geographic and virtual locations
+Effect Chain / Harm,Create; reuse vocabulary,AMAS and ETSI harm categories,Sources conflate the stages
+Vulnerability,Create,–,Sources use the term for different things
+Infrastructure,Create; align,STIX infrastructure,Distinguished from channel

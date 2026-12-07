@@ -1,0 +1,2 @@
+id,question,modules_or_dimensions,answered_in,query_file,expected_result
+CQ1,Which ... ?,"A, B",test graph,queries.rq#CQ1,1 row

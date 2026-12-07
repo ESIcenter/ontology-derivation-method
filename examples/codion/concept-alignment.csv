@@ -1,0 +1,15 @@
+Concept,In the sources,Relation,Resolution in CODION
+Technique,DISARM technique; ATT&CK technique; STIX attack-pattern,Equivalent,DISARM techniques reused as individuals; STIX correspondence (Table 7.2)
+Campaign and incident,DISARM and STIX campaign; FIMI incident; STIX incident,Different granularity,"Campaign, Incident and Activity as three levels"
+Actor,STIX threat-actor with roles; ALERT actor types; Hybrid CoE proxy statuses,Conflict: role treated as type,Rigid entity types; roles through ActorParticipation (Chapter 6)
+Phase or stage,DISARM phases (adversary); RESIST stages (defender),Conflict: different sequences,Separate vocabularies: DISARM phases; responseWorkflowStage
+"Effect, impact, harm",ABCDE effect; ALERT effects; AMAS and ETSI harm,"Broader and narrower, often conflated",ImmediateEffect → Outcome → Impact → Harm
+Target,ABCDE target audience; DISARM target audience analysis; STIX targets,Narrower (audience) and broader (any object),"TargetingRelation, with AudienceRelationship as its specialisation"
+Vulnerability,STIX and ENISA vulnerability (software); RESIST and ABCDE susceptibility,Conflict: homonym,Vulnerability with four branches; TechnicalVulnerability kept distinct
+Claim and narrative,ABCDE content; DISARM and FIMI narratives,Often conflated,"Claim, Narrative and Topic as disjoint classes"
+Attribution,STIX attributed-to (asserted relation); FIMI attribution (assessment),Conflict: fact versus judgement,"Assertion with source, evidence and confidence"
+Infrastructure and channel,ENISA and STIX infrastructure; DISARM platforms and channels,Often conflated,Channel and Infrastructure as disjoint classes
+Countermeasure,DISARM counters; STIX course-of-action; RESIST responses; D3FEND techniques,Equivalent or broader,DISARM counters reused; Countermeasure hierarchy; D3FEND alignment
+FIMI Taxonomy v4.1,Strategic functions; mechanisms; terrain factors; channel types,Broadly corresponding,Objective; ManipulationTechnique; Vulnerability; Channel
+Johnson et al. (cicmod),Action; Network; Agent; Influence; cyber and physical realm,"Narrower, partly corresponding",Activity and ContentItem; Channel and AudienceSegment; Actor; Effect
+IOO,"Threat, channel and social domains (incl. Cyber Persona, Community)",Partly corresponding,"Modules B and C; Module A; Account; AudienceSegment; Narrative, Event, Location"

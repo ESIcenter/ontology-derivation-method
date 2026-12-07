@@ -1,0 +1,15 @@
+flowchart LR
+  S1["<b>S1 Scope and<br/>competency questions</b><br/><code>competency-questions.csv</code>"]
+  S2["<b>S2 Identify<br/>resources</b><br/><code>resources.csv</code>"]
+  S3["<b>S3 Characterise<br/>resources</b><br/><code>resources.csv</code>"]
+  S4["<b>S4 Coverage<br/>and overlap</b><br/><code>coverage-matrix.csv</code><br/><code>coverage_figures.py</code>"]
+  S5["<b>S5 Relationships,<br/>alignment, gaps</b><br/><code>relationships.csv</code><br/><code>concept-alignment.csv</code>"]
+  S6["<b>S6 Reuse decision</b><br/>reuse · align · extend · create<br/><code>reuse-decisions.csv</code>"]
+  S7["<b>S7 Model, formalise,<br/>evaluate</b><br/><code>cq_tests.py</code><br/><code>module_connections.py</code>"]
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7
+  S1 -. dimensions .-> S4
+  S7 -. "iterate: revise questions and modules" .-> S1
+  classDef step fill:#F7F9FC,stroke:#0F2D52,stroke-width:1.5px,color:#0F2D52;
+  classDef decision fill:#FDF3E1,stroke:#B26A00,stroke-width:1.5px,color:#0F2D52;
+  class S1,S2,S3,S4,S5,S7 step;
+  class S6 decision;

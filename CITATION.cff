@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this method, please cite it as below."
+title: "Deriving an ontology from fragmented frameworks: method, templates and scripts"
+version: 1.0.0
+date-released: 2026-12-05
+type: software
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/ESIcenter/ontology-derivation-method"
+abstract: >-
+  A seven-step method for deriving an ontology from many partial, mostly informal frameworks: competency questions,
+  identification and characterisation of resources, coverage and overlap, relationships and concept alignment, and an
+  explicit reuse decision (reuse, align, extend, create) for each dimension, followed by modelling and evaluation.
+  Templates, scripts and the CODION example.
+keywords: [ontology engineering, ontology reuse, competency questions, framework comparison, knowledge graph]
+authors:
+  - family-names: Tagarev
+    given-names: Todor
+    affiliation: "Institute of Information and Communication Technologies, Bulgarian Academy of Sciences"
+    orcid: "https://orcid.org/0000-0003-4424-0201"
+  - family-names: Sharkov
+    given-names: George
+    affiliation: "Institute of Information and Communication Technologies, Bulgarian Academy of Sciences; Research and Development and Innovation Consortium, Sofia, Bulgaria"
+    orcid: "https://orcid.org/0000-0001-5086-311X"

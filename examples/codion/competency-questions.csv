@@ -1,0 +1,12 @@
+id,question,modules_or_dimensions,answered_in,query_file,expected_result
+CQ1,"Which pairs of content items are coordinated, and are their authors also assessed as behaving in a coordinated way?","A, B, E",8.1,"competency-queries, Q1",1 row
+CQ2,"Which campaigns target institutions or decision processes, and with what confidence?","B, C",8.2,"competency-queries, Q2",2 rows
+CQ3,Which actors have an operational role that differs from the role measured by their network position?,"B, E",8.3,"competency-queries, Q3",1 row
+CQ4,"Through which immediate effects, outcomes and impacts does a vulnerability lead to harm?",D,8.4,"competency-queries, Q4",1 row
+CQ5,"Which topics are assessed as highly exploitable, in which context, and with what confidence?","A, E",8.5,"competency-queries, Q5",1 row
+CQ6,How far did a campaign progress from its intended audience to an affected audience?,"B, C",8.6,"competency-queries, Q6",6 rows
+CQ7,"Which actors are attributed to the campaign, directly or through its participants, with what confidence and on what evidence?","B, C, E",8.7,"worked-example-queries, CQ7",2 rows
+CQ8,"Which claims spread in the campaign have been fact-checked, with what verdict, and through which channels did they reach which audiences?","A, B, E",8.7,"worked-example-queries, CQ8",3 rows
+CQ9,"Which DISARM techniques did the campaign use, which vulnerabilities do they exploit, and which countermeasures address them?","C, D",8.7,"worked-example-queries, CQ9",6 rows
+CQ10,"Which unidentified or pseudonymous actors took part in the campaign, in which roles, and through which accounts or assets?",B,8.7,"worked-example-queries, CQ10",3 rows
+CQ11,"Which harms are documented for the campaign, and from which vulnerabilities do they trace?","C, D",8.7,"worked-example-queries, CQ11 (with reasoner)",0 rows without a reasoner (1 row on the inferred graph)

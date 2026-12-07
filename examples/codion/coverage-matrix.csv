@@ -1,0 +1,17 @@
+dimension,DISARM,FIMI,ENISA,AMAS,ABCDE,ATT&CK,STIX 2.1,ALERT,RESIST,ETSI
+Actor / Threat Actor,●,○,○,–,●,●,●,●,○,–
+Campaign / Operation,●,●,○,–,○,●,●,●,–,–
+TTP / Behaviour,●,●,○,–,●,●,●,●,○,–
+ContentItem / Artifact,○,○,○,●,●,–,○,–,○,–
+Target / Targeting,○,○,–,–,●,○,○,○,○,–
+Claim / Veracity,○,–,–,●,●,–,–,–,○,–
+Narrative / Topic,○,○,–,–,○,–,–,–,○,–
+Sentiment / Affect / Emotion,–,–,–,–,○,–,–,–,–,–
+Network Position,○,–,–,–,–,–,–,–,–,–
+AudienceSegment,○,–,–,–,●,–,○,○,●,–
+Location / Geography,–,○,–,–,○,○,●,–,–,–
+Objective / Motivation,○,○,–,–,○,●,●,●,○,–
+Effect Chain / Harm,○,○,○,●,●,○,○,●,●,●
+Vulnerability,–,–,○,–,○,–,–,–,○,○
+Infrastructure,○,–,●,–,–,○,●,–,–,–
+Countermeasure / Response,●,●,○,○,○,○,○,●,●,○

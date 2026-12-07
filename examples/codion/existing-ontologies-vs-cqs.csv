@@ -1,0 +1,12 @@
+CQ,STIX 2.1,IOO,Johnson et al.,FANDET,Chandrasekaran et al.,CODION
+CQ1 Coordination and actor assessment,–,○,○,○,○,●
+CQ2 Targeting of institutions and processes,○,○,–,–,–,●
+CQ3 Role versus network position,–,–,–,–,–,●
+CQ4 Vulnerability-to-harm pathway,–,–,○,–,○,●
+CQ5 Topic exploitability in context,–,–,–,–,–,●
+CQ6 Audience progression,–,–,○,–,–,●
+CQ7 Attribution with confidence and evidence,○,○,–,–,–,●
+"CQ8 Fact-checked claims, channels and audiences",–,○,–,○,○,●
+"CQ9 Techniques, vulnerabilities and countermeasures",○,○,–,–,–,●
+"CQ10 Unidentified actors, roles and accounts",○,○,–,–,–,●
+CQ11 Harms traced to vulnerabilities,–,–,–,–,–,●

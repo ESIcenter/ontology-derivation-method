@@ -1,0 +1,7 @@
+Relationship,DISARM,FIMI,ENISA,AMAS,ABCDE,ATT&CK,STIX 2.1,ALERT,RESIST,ETSI
+"Actor participates in a campaign, with role and confidence",○,○,–,–,○,○,○,○,○,–
+Campaign targets an entity other than an audience,○,○,○,–,○,○,●,○,○,–
+Technique exploits a cognitive or social vulnerability,–,–,–,–,–,–,–,–,○,–
+Vulnerability leads through effects to harm,–,–,–,○,○,–,–,○,○,○
+"Assertion with source, evidence and confidence",–,○,–,○,–,–,○,–,–,○
+Content makes a claim that belongs to a narrative,○,○,–,○,●,–,–,–,○,–

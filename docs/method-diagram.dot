@@ -1,0 +1,15 @@
+digraph M {
+  graph [rankdir=LR, fontname="Calibri", nodesep=0.25, ranksep=0.35, pad=0.15];
+  node [shape=box, style="rounded,filled", fontname="Calibri", fontsize=11, fillcolor="#F7F9FC", color="#0F2D52", penwidth=1.4, margin="0.12,0.06"];
+  edge [color="#5B6675", arrowsize=0.6, fontname="Calibri", fontsize=9, fontcolor="#5B6675"];
+  S1 [label=<<b>S1 Scope and<br/>competency questions</b><br/><font point-size="9" face="Consolas">competency-questions.csv</font>>];
+  S2 [label=<<b>S2 Identify<br/>resources</b><br/><font point-size="9" face="Consolas">resources.csv</font>>];
+  S3 [label=<<b>S3 Characterise<br/>resources</b><br/><font point-size="9" face="Consolas">resources.csv</font>>];
+  S4 [label=<<b>S4 Coverage<br/>and overlap</b><br/><font point-size="9" face="Consolas">coverage-matrix.csv<br/>coverage_figures.py</font>>];
+  S5 [label=<<b>S5 Relationships,<br/>alignment, gaps</b><br/><font point-size="9" face="Consolas">relationships.csv<br/>concept-alignment.csv</font>>];
+  S6 [label=<<b>S6 Reuse decision</b><br/><font point-size="9">reuse · align · extend · create</font><br/><font point-size="9" face="Consolas">reuse-decisions.csv</font>>, fillcolor="#FDF3E1", color="#B26A00"];
+  S7 [label=<<b>S7 Model, formalise,<br/>evaluate</b><br/><font point-size="9" face="Consolas">cq_tests.py<br/>module_connections.py</font>>];
+  S1 -> S2 -> S3 -> S4 -> S5 -> S6 -> S7;
+  S7 -> S1 [label="iterate: revise questions and modules", style=dashed, constraint=false];
+  S1 -> S4 [label="dimensions", style=dotted, constraint=false];
+}
