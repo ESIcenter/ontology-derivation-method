@@ -2,7 +2,7 @@ dimension,DISARM,FIMI,ENISA,AMAS,ABCDE,ATT&CK,STIX 2.1,ALERT,RESIST,ETSI
 Actor / Threat Actor,●,○,○,–,●,●,●,●,○,–
 Campaign / Operation,●,●,○,–,○,●,●,●,–,–
 TTP / Behaviour,●,●,○,–,●,●,●,●,○,–
-ContentItem / Artifact,○,○,○,●,●,–,○,–,○,–
+ContentItem / Artefact,○,○,○,●,●,–,○,–,○,–
 Target / Targeting,○,○,–,–,●,○,○,○,○,–
 Claim / Veracity,○,–,–,●,●,–,–,–,○,–
 Narrative / Topic,○,○,–,–,○,–,–,–,○,–

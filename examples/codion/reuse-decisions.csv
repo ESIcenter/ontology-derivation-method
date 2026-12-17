@@ -3,7 +3,7 @@ TTP / Behaviour,Reuse; extend,DISARM v1.6,"Maintained, machine-readable, adopted
 Countermeasure / Response,Reuse; extend; align,DISARM counters; D3FEND; STIX,"DISARM counters reused; classes added for legal, educational and narrative responses"
 Actor / Threat Actor,Create; align,PROV-O; W3C ORG; STIX,Sources mix rigid types and roles
 Campaign / Operation,Create; align,STIX,Granularity differs across sources
-ContentItem / Artifact,Create; align,PROV-O; schema.org,No formal source at the needed granularity
+ContentItem / Artefact,Create; align,PROV-O; schema.org,No formal source at the needed granularity
 Claim / Veracity,Create; align,"schema.org Claim, ClaimReview",Claim distinguished from narrative and fact check
 Narrative / Topic,Create,–,No source covers it primarily
 Target / Targeting,Create; align,STIX targets,Sources limited to audiences
